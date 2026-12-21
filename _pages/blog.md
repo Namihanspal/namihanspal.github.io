@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
+title: Blog
 nav: false # turn on once you publish posts
 nav_order: 1
 pagination:

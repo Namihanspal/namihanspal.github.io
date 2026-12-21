@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Senior Data Scientist · GenAI and ML systems · Bangalore
 

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://namihanspal.github.io/sitemap.xml

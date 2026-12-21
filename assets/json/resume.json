@@ -58,9 +58,7 @@
       "location": "Chennai, India",
       "startDate": "2020-11",
       "endDate": "2021-04",
-      "highlights": [
-        "Built a meal recommendation engine for combo meals from past orders with coupons, increasing revenue by 80%."
-      ]
+      "highlights": ["Built a meal recommendation engine for combo meals from past orders with coupons, increasing revenue by 80%."]
     },
     {
       "name": "LatentView Analytics",
@@ -78,9 +76,7 @@
       "location": "Chennai, India",
       "startDate": "2017-12",
       "endDate": "2018-12",
-      "highlights": [
-        "Built demand forecasting models and driver analysis, customer cohorts, KPI tracking and dashboards."
-      ]
+      "highlights": ["Built demand forecasting models and driver analysis, customer cohorts, KPI tracking and dashboards."]
     },
     {
       "name": "NTT Data",
@@ -88,9 +84,7 @@
       "location": "Chennai, India",
       "startDate": "2015-04",
       "endDate": "2017-11",
-      "highlights": [
-        "Developed and maintained modules for an enterprise healthcare platform."
-      ]
+      "highlights": ["Developed and maintained modules for an enterprise healthcare platform."]
     }
   ],
   "education": [
@@ -139,25 +133,11 @@
     },
     {
       "name": "Data Engineering & Analytics",
-      "keywords": [
-        "Python",
-        "SQL",
-        "PySpark",
-        "REST APIs",
-        "Celery",
-        "Power BI"
-      ]
+      "keywords": ["Python", "SQL", "PySpark", "REST APIs", "Celery", "Power BI"]
     },
     {
       "name": "Cloud & MLOps",
-      "keywords": [
-        "AWS",
-        "Azure",
-        "Databricks",
-        "Airflow",
-        "MLflow",
-        "CI/CD"
-      ]
+      "keywords": ["AWS", "Azure", "Databricks", "Airflow", "MLflow", "CI/CD"]
     }
   ]
 }
